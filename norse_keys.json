@@ -1,0 +1,557 @@
+{
+  "old_norse": {
+    "space_label": "Old Norse",
+    "rows": [
+      [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "0"
+      ],
+      [
+        "\u00e1",
+        "\u00e9",
+        "\u00ed",
+        "\u00fd",
+        "\u00f3",
+        "\u00f8",
+        "\u01eb",
+        "\u0153",
+        "\u00fa"
+      ],
+      [
+        "q",
+        "w",
+        "e",
+        "r",
+        "t",
+        "y",
+        "u",
+        "i",
+        "o",
+        "p",
+        "\u00f0"
+      ],
+      [
+        "a",
+        "s",
+        "d",
+        "f",
+        "g",
+        "h",
+        "j",
+        "k",
+        "l",
+        "\u00e6"
+      ],
+      [
+        "z",
+        "x",
+        "c",
+        "v",
+        "b",
+        "n",
+        "m",
+        "\u00fe"
+      ]
+    ],
+    "rows_shifted": [
+      [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "0"
+      ],
+      [
+        "\u00c1",
+        "\u00c9",
+        "\u00cd",
+        "\u00dd",
+        "\u00d3",
+        "\u00d8",
+        "\u01ea",
+        "\u0152",
+        "\u00da"
+      ],
+      [
+        "Q",
+        "W",
+        "E",
+        "R",
+        "T",
+        "Y",
+        "U",
+        "I",
+        "O",
+        "P",
+        "\u00d0"
+      ],
+      [
+        "A",
+        "S",
+        "D",
+        "F",
+        "G",
+        "H",
+        "J",
+        "K",
+        "L",
+        "\u00c6"
+      ],
+      [
+        "Z",
+        "X",
+        "C",
+        "V",
+        "B",
+        "N",
+        "M",
+        "\u00de"
+      ]
+    ],
+    "extra_key": ".",
+    "bottom_right_key": ",",
+    "bottom_right_hold": "."
+  },
+  "elder": {
+    "space_label": "Elder Fu\u00feark",
+    "cols": 6,
+    "cards": [
+      [
+        "\u16a0",
+        "fehu",
+        "f"
+      ],
+      [
+        "\u16a2",
+        "\u016bruz",
+        "u, \u00fa, v"
+      ],
+      [
+        "\u16a6",
+        "\u00feurisaz",
+        "\u00fe, \u00f0"
+      ],
+      [
+        "\u16a8",
+        "ansuz",
+        "a, \u00e1"
+      ],
+      [
+        "\u16b1",
+        "raid\u014d",
+        "r"
+      ],
+      [
+        "\u16b2",
+        "kaunan",
+        "k"
+      ],
+      [
+        "\u16b7",
+        "geb\u014d",
+        "g"
+      ],
+      [
+        "\u16b9",
+        "wunj\u014d",
+        "w"
+      ],
+      [
+        "\u16ba",
+        "hagalaz",
+        "h"
+      ],
+      [
+        "\u16be",
+        "naudiz",
+        "n"
+      ],
+      [
+        "\u16c1",
+        "\u012bsaz",
+        "i, \u00ed"
+      ],
+      [
+        "\u16c3",
+        "j\u0113ra",
+        "j, y"
+      ],
+      [
+        "\u16c7",
+        "\u012bwaz",
+        "\u00e6"
+      ],
+      [
+        "\u16c8",
+        "per\u00fe\u014d",
+        "p"
+      ],
+      [
+        "\u16c9",
+        "algiz",
+        "z"
+      ],
+      [
+        "\u16ca",
+        "s\u014dwil\u014d",
+        "s"
+      ],
+      [
+        "\u16cf",
+        "t\u012bwaz",
+        "t"
+      ],
+      [
+        "\u16d2",
+        "berkanan",
+        "b"
+      ],
+      [
+        "\u16d6",
+        "ehwaz",
+        "e, \u00e9"
+      ],
+      [
+        "\u16d7",
+        "mannaz",
+        "m"
+      ],
+      [
+        "\u16da",
+        "laguz",
+        "l"
+      ],
+      [
+        "\u16dc",
+        "ingwaz",
+        "\u014b, ng"
+      ],
+      [
+        "\u16de",
+        "dagaz",
+        "d"
+      ],
+      [
+        "\u16df",
+        "\u014d\u00fealan",
+        "o, \u00f3, \u00f8, \u01eb"
+      ]
+    ],
+    "divider_key": "\u2022"
+  },
+  "younger_lb": {
+    "space_label": "Younger Fu\u00feark (Long)",
+    "cols": 4,
+    "cards": [
+      [
+        "\u16a0",
+        "f\u00e9",
+        "f, v"
+      ],
+      [
+        "\u16a2",
+        "\u00far",
+        "u, o, y, \u00f8"
+      ],
+      [
+        "\u16a6",
+        "\u00feurs",
+        "\u00fe, \u00f0"
+      ],
+      [
+        "\u16ac",
+        "\u00f3ss",
+        "\u0105, o"
+      ],
+      [
+        "\u16b1",
+        "rei\u00f0",
+        "r"
+      ],
+      [
+        "\u16b4",
+        "kaun",
+        "k, g"
+      ],
+      [
+        "\u16bc",
+        "hagall",
+        "h"
+      ],
+      [
+        "\u16be",
+        "nau\u00f0r",
+        "n"
+      ],
+      [
+        "\u16c1",
+        "\u00edss",
+        "i, e, j"
+      ],
+      [
+        "\u16c5",
+        "\u00e1r",
+        "a, \u00e6, \u01eb"
+      ],
+      [
+        "\u16cb",
+        "s\u00f3l",
+        "s"
+      ],
+      [
+        "\u16cf",
+        "t\u00fdr",
+        "t, d"
+      ],
+      [
+        "\u16d2",
+        "bjarkan",
+        "b, p"
+      ],
+      [
+        "\u16d8",
+        "ma\u00f0r",
+        "m"
+      ],
+      [
+        "\u16da",
+        "l\u01ebgr",
+        "l"
+      ],
+      [
+        "\u16e6",
+        "\u00fdr",
+        "\u0280"
+      ]
+    ],
+    "divider_key": "\u2022"
+  },
+  "younger_st": {
+    "space_label": "Younger Fu\u00feark (Short)",
+    "cols": 4,
+    "cards": [
+      [
+        "\u16a0",
+        "f\u00e9",
+        "f, v"
+      ],
+      [
+        "\u16a2",
+        "\u00far",
+        "u, o, y, \u00f8"
+      ],
+      [
+        "\u16a6",
+        "\u00feurs",
+        "\u00fe, \u00f0"
+      ],
+      [
+        "\u16ac",
+        "\u00f3ss",
+        "\u0105, o"
+      ],
+      [
+        "\u16b1",
+        "rei\u00f0",
+        "r"
+      ],
+      [
+        "\u16b4",
+        "kaun",
+        "k, g"
+      ],
+      [
+        "\u16bd",
+        "hagall",
+        "h"
+      ],
+      [
+        "\u16bf",
+        "nau\u00f0r",
+        "n"
+      ],
+      [
+        "\u16c1",
+        "\u00edss",
+        "i, e, j"
+      ],
+      [
+        "\u16c6",
+        "\u00e1r",
+        "a, \u00e6, \u01eb"
+      ],
+      [
+        "\u16cc",
+        "s\u00f3l",
+        "s"
+      ],
+      [
+        "\u16d0",
+        "t\u00fdr",
+        "t, d"
+      ],
+      [
+        "\u16d3",
+        "bjarkan",
+        "b, p"
+      ],
+      [
+        "\u16d9",
+        "ma\u00f0r",
+        "m"
+      ],
+      [
+        "\u16da",
+        "l\u01ebgr",
+        "l"
+      ],
+      [
+        "\u16e7",
+        "\u00fdr",
+        "\u0280"
+      ]
+    ],
+    "divider_key": "\u2022"
+  },
+  "medieval": {
+    "space_label": "Medieval Fu\u00feork",
+    "cols": 6,
+    "cards": [
+      [
+        "\u16a0",
+        "f\u00e9",
+        "f"
+      ],
+      [
+        "\u16a1",
+        "f\u00e9 st.",
+        "v"
+      ],
+      [
+        "\u16a2",
+        "\u00far",
+        "u"
+      ],
+      [
+        "\u16a4",
+        "\u00fdr",
+        "y"
+      ],
+      [
+        "\u16a6",
+        "\u00feurs",
+        "\u00fe"
+      ],
+      [
+        "\u16a7",
+        "\u00feurs st.",
+        "\u00f0"
+      ],
+      [
+        "\u16ae",
+        "\u00f3ss",
+        "o"
+      ],
+      [
+        "\u16af",
+        "\u00f8",
+        "\u00f8"
+      ],
+      [
+        "\u16b1",
+        "rei\u00f0",
+        "r"
+      ],
+      [
+        "\u16b4",
+        "kaun",
+        "k"
+      ],
+      [
+        "\u16b5",
+        "kaun st.",
+        "g"
+      ],
+      [
+        "\u16bc",
+        "hagall",
+        "h"
+      ],
+      [
+        "\u16be",
+        "nau\u00f0r",
+        "n"
+      ],
+      [
+        "\u16c1",
+        "\u00edss",
+        "i"
+      ],
+      [
+        "\u16c2",
+        "\u00edss st.",
+        "e"
+      ],
+      [
+        "\u16c6",
+        "\u00e1r",
+        "a"
+      ],
+      [
+        "\u16c5",
+        "\u00e6",
+        "\u00e6"
+      ],
+      [
+        "\u16cb",
+        "s\u00f3l",
+        "s"
+      ],
+      [
+        "\u16cd",
+        "c / z",
+        "c, s"
+      ],
+      [
+        "\u16cf",
+        "t\u00fdr",
+        "t"
+      ],
+      [
+        "\u16d1",
+        "t\u00fdr st.",
+        "d"
+      ],
+      [
+        "\u16d2",
+        "bjarkan",
+        "b"
+      ],
+      [
+        "\u16d4",
+        "bjarkan st.",
+        "p"
+      ],
+      [
+        "\u16d8",
+        "ma\u00f0r / l\u01ebgr",
+        "m, l"
+      ]
+    ],
+    "divider_key": "\u2022"
+  },
+  "dictionary_url": "https://gjakkrdagnyjarson.github.io/Old-Norse-Dictionary/"
+}
